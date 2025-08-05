@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My RGB Portfolio - Home</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="background"></div>
+
+<nav>
+  <h1>My Portfolio</h1>
+  <ul>
+    <li><a href="index.html">Home</a></li>
+    <li><a href="skills.html">Skills</a></li>
+    <li><a href="about.html">About</a></li>
+    <li><a href="contact.html">Contact</a></li>
+  </ul>
+  <a href="login.html"><button class="login-btn">Login</button></a>
+</nav>
+
+<section class="section hero">
+  <h2>Welcome to My RGB Portfolio</h2>
+  <p>A simple, beginner-friendly animated portfolio website.</p>
+</section>
+
+<footer>
+  <p>© 2025 My Portfolio. All Rights Reserved.</p>
+</footer>
+</body>
+</html>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My RGB Portfolio - Home</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="background"></div>
+
+<nav>
+  <h1>My Portfolio</h1>
+  <ul>
+    <li><a href="index.html">Home</a></li>
+    <li><a href="skills.html">Skills</a></li>
+    <li><a href="about.html">About</a></li>
+    <li><a href="contact.html">Contact</a></li>
+  </ul>
+  <a href="login.html"><button class="login-btn">Login</button></a>
+</nav>
+
+<section class="section hero">
+  <h2>Welcome to My RGB Portfolio</h2>
+  <p>A simple, beginner-friendly animated portfolio website.</p>
+</section>
+
+<footer>
+  <p>© 2025 My Portfolio. All Rights Reserved.</p>
+</footer>
+</body>
+</html>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My RGB Portfolio - Home</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="background"></div>
+
+<nav>
+  <h1>My Portfolio</h1>
+  <ul>
+    <li><a href="index.html">Home</a></li>
+    <li><a href="skills.html">Skills</a></li>
+    <li><a href="about.html">About</a></li>
+    <li><a href="contact.html">Contact</a></li>
+  </ul>
+  <a href="login.html"><button class="login-btn">Login</button></a>
+</nav>
+
+<section class="section hero">
+  <h2>Welcome to My RGB Portfolio</h2>
+  <p>A simple, beginner-friendly animated portfolio website.</p>
+</section>
+
+<footer>
+  <p>© 2025 My Portfolio. All Rights Reserved.</p>
+</footer>
+</body>
+</html>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My RGB Portfolio - Home</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="background"></div>
+
+<nav>
+  <h1>My Portfolio</h1>
+  <ul>
+    <li><a href="index.html">Home</a></li>
+    <li><a href="skills.html">Skills</a></li>
+    <li><a href="about.html">About</a></li>
+    <li><a href="contact.html">Contact</a></li>
+  </ul>
+  <a href="login.html"><button class="login-btn">Login</button></a>
+</nav>
+
+<section class="section hero">
+  <h2>Welcome to My RGB Portfolio</h2>
+  <p>A simple, beginner-friendly animated portfolio website.</p>
+</section>
+
+<footer>
+  <p>© 2025 My Portfolio. All Rights Reserved.</p>
+</footer>
+</body>
+</html>
