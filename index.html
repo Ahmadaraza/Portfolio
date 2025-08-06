@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>My RGB Portfolio</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box;font-family:Arial,sans-serif;}
+body{overflow-x:hidden;}
+.background{position:fixed;width:100%;height:100%;background:linear-gradient(270deg,#ff0000,#00ff00,#0000ff);background-size:600% 600%;animation:Animation 10s infinite;z-index:-1;}
+@keyframes Animation{0%{background-position:0% 50%;}50%{background-position:100% 50%;}100%{background-position:0% 50%;}}
+nav{width:100%;background:rgba(0,0,0,0.6);padding:15px 20px;display:flex;justify-content:space-between;align-items:center;color:white;position:sticky;top:0;}
+nav h1 a{color:white;text-decoration:none;}
+nav ul{display:flex;list-style:none;}
+nav ul li{margin:0 15px;position:relative;}
+nav ul li a{color:white;text-decoration:none;font-weight:bold;position:relative;}
+nav ul li a::after{content:"";position:absolute;width:0;height:2px;background:white;bottom:-3px;left:0;transition:0.3s;}
+nav ul li a:hover::after{width:100%;}
+.login-btn{padding:8px 15px;border:none;background:white;color:black;cursor:pointer;transition:0.3s;}
+.login-btn:hover{transform:scale(1.1);background:black;color:white;}
+.section{padding:50px 20px;text-align:center;color:white;}
+.hero h2{font-size:40px;margin-bottom:10px;}
+.hero p{font-size:18px;}
+.projects{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:20px;max-width:1000px;margin:auto;}
+.card{background:rgba(255,255,255,0.1);padding:20px;border-radius:10px;color:white;transition:0.3s;}
+.card:hover{transform:scale(1.05);box-shadow:0 0 15px rgba(255,255,255,0.5);}
+.extra{max-width:700px;margin:40px auto;background:rgba(0,0,0,0.4);padding:20px;border-radius:10px;}
+.extra h3{margin-bottom:10px;}
+footer{text-align:center;background:rgba(0,0,0,0.7);color:white;padding:10px;margin-top:40px;}
+</style>
+</head>
+<body>
+<div class="background"></div>
+
+<nav>
+<h1><a href="index.html">My Portfolio</a></h1>
+<ul>
+<li><a href="index.html">Home</a></li>
+<li><a href="skills.html">Skills</a></li>
+<li><a href="about.html">About</a></li>
+<li><a href="contact.html">Contact</a></li>
+</ul>
+<a href="login.html"><button class="login-btn">Login</button></a>
+</nav>
+
+<section class="section hero">
+<h2>Welcome to My Portfolio</h2>
+<p>portfolio website.</p>
+</section>
+
+<section class="section">
+<h2>Why Hire Me?</h2>
+<div class="extra">
+<p>I create modern, responsive, and interactive websites with a strong focus on clean design and smooth user experience.  
+My passion for web development drives me to keep learning and implementing the latest trends in technology.</p>
+</div>
+</section>
+
+<section class="section">
+<h2>My Skills</h2>
+<div class="projects">
+<div class="card"><h3>HTML</h3><p>Building structured, semantic, and SEO-friendly content.</p></div>
+<div class="card"><h3>CSS</h3><p>Advanced styling, transitions, and animations to make pages beautiful.</p></div>
+<div class="card"><h3>JavaScript</h3><p>Adding interactivity and logic to web pages.</p></div>
+<div class="card"><h3>UI/UX</h3><p>Designing user-friendly interfaces with a focus on usability.</p></div>
+</div>
+</section>
+
+<footer>
+<p>© 2025 My Portfolio. All Rights Reserved.</p>
+</footer>
+</body>
+</html>
