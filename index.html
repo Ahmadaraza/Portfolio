@@ -3,71 +3,163 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>My RGB Portfolio</title>
+<title>My Portfolio</title>
 <style>
 *{margin:0;padding:0;box-sizing:border-box;font-family:Arial,sans-serif;}
+html{scroll-behavior:smooth;}
 body{overflow-x:hidden;}
-.background{position:fixed;width:100%;height:100%;background:linear-gradient(270deg,#ff0000,#00ff00,#0000ff);background-size:600% 600%;animation:Animation 10s infinite;z-index:-1;}
-@keyframes Animation{0%{background-position:0% 50%;}50%{background-position:100% 50%;}100%{background-position:0% 50%;}}
-nav{width:100%;background:rgba(0,0,0,0.6);padding:15px 20px;display:flex;justify-content:space-between;align-items:center;color:white;position:sticky;top:0;}
+.background{
+    position:fixed;width:100%;height:100%;
+    background:linear-gradient(270deg,#ff0000,#00ff00,#0000ff);
+    background-size:600% 600%;
+    animation:Animation 10s infinite;
+    z-index:-1;
+}
+@keyframes Animation{
+    0%{background-position:0% 50%;}
+    50%{background-position:100% 50%;}
+    100%{background-position:0% 50%;}
+}
+nav{
+    width:100%;background:rgba(0,0,0,0.6);
+    padding:15px 20px;display:flex;justify-content:space-between;
+    align-items:center;color:white;position:sticky;top:0;z-index:10;
+}
 nav h1 a{color:white;text-decoration:none;}
 nav ul{display:flex;list-style:none;}
 nav ul li{margin:0 15px;position:relative;}
-nav ul li a{color:white;text-decoration:none;font-weight:bold;position:relative;}
-nav ul li a::after{content:"";position:absolute;width:0;height:2px;background:white;bottom:-3px;left:0;transition:0.3s;}
+nav ul li a{
+    color:white;text-decoration:none;font-weight:bold;position:relative;
+}
+nav ul li a::after{
+    content:"";position:absolute;width:0;height:2px;background:white;bottom:-3px;left:0;transition:0.3s;
+}
 nav ul li a:hover::after{width:100%;}
-.login-btn{padding:8px 15px;border:none;background:white;color:black;cursor:pointer;transition:0.3s;}
+.login-btn{
+    padding:8px 15px;border:none;background:white;color:black;cursor:pointer;transition:0.3s;
+}
 .login-btn:hover{transform:scale(1.1);background:black;color:white;}
-.section{padding:50px 20px;text-align:center;color:white;}
+.section{
+    padding:60px 20px;text-align:center;color:white;max-width:1000px;margin:auto;
+}
 .hero h2{font-size:40px;margin-bottom:10px;}
 .hero p{font-size:18px;}
-.projects{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:20px;max-width:1000px;margin:auto;}
-.card{background:rgba(255,255,255,0.1);padding:20px;border-radius:10px;color:white;transition:0.3s;}
+.projects{
+    display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:20px;margin-top:20px;
+}
+.card{
+    background:rgba(255,255,255,0.1);padding:20px;border-radius:10px;
+    color:white;transition:0.3s;
+}
 .card:hover{transform:scale(1.05);box-shadow:0 0 15px rgba(255,255,255,0.5);}
-.extra{max-width:700px;margin:40px auto;background:rgba(0,0,0,0.4);padding:20px;border-radius:10px;}
-.extra h3{margin-bottom:10px;}
-footer{text-align:center;background:rgba(0,0,0,0.7);color:white;padding:10px;margin-top:40px;}
+.extra{
+    max-width:700px;margin:20px auto;background:rgba(0,0,0,0.4);
+    padding:20px;border-radius:10px;
+}
+.contact-form{
+    max-width:400px;margin:20px auto;background:rgba(0,0,0,0.3);
+    padding:20px;border-radius:10px;display:flex;flex-direction:column;
+}
+.contact-form input,.contact-form textarea{
+    padding:10px;margin:5px 0;border:none;border-radius:5px;transition:0.3s;
+}
+.contact-form input:focus,.contact-form textarea:focus{
+    outline:none;box-shadow:0 0 8px white;
+}
+.contact-form button{
+    background:white;color:black;padding:10px;border:none;cursor:pointer;margin-top:10px;transition:0.3s;
+}
+.contact-form button:hover{transform:scale(1.05);background:black;color:white;}
+.social-links{margin-top:30px;}
+.social-links a{
+    display:inline-block;margin:5px 10px;color:white;text-decoration:none;font-weight:bold;transition:0.3s;
+}
+.social-links a:hover{color:yellow;}
+footer{
+    text-align:center;background:rgba(0,0,0,0.7);color:white;padding:10px;margin-top:40px;
+}
 </style>
 </head>
 <body>
 <div class="background"></div>
 
 <nav>
-<h1><a href="index.html">My Portfolio</a></h1>
+<h1><a href="#home">My Portfolio</a></h1>
 <ul>
-<li><a href="index.html">Home</a></li>
-<li><a href="skills.html">Skills</a></li>
-<li><a href="about.html">About</a></li>
-<li><a href="contact.html">Contact</a></li>
+<li><a href="#home">Home</a></li>
+<li><a href="#skills">Skills</a></li>
+<li><a href="#about">About</a></li>
+<li><a href="#contact">Contact</a></li>
 </ul>
-<a href="login.html"><button class="login-btn">Login</button></a>
+<a href="#login"><button class="login-btn">Login</button></a>
 </nav>
 
-<section class="section hero">
+<section id="home" class="section hero">
 <h2>Welcome to My Portfolio</h2>
-<p>portfolio website.</p>
+<p>Portfolio website showcasing my skills and work.</p>
 </section>
 
 <section class="section">
 <h2>Why Hire Me?</h2>
 <div class="extra">
-<p>I create modern, responsive, and interactive websites with a strong focus on clean design and smooth user experience.  
-My passion for web development drives me to keep learning and implementing the latest trends in technology.</p>
+<p>I create modern, responsive, and interactive websites with a strong focus on clean design and smooth user experience. My passion for web development drives me to keep learning and implementing the latest trends in technology.</p>
 </div>
 </section>
 
-<section class="section">
+<section id="skills" class="section">
 <h2>My Skills</h2>
 <div class="projects">
-<div class="card"><h3>HTML</h3><p>Building structured, semantic, and SEO-friendly content.</p></div>
-<div class="card"><h3>CSS</h3><p>Advanced styling, transitions, and animations to make pages beautiful.</p></div>
-<div class="card"><h3>JavaScript</h3><p>Adding interactivity and logic to web pages.</p></div>
-<div class="card"><h3>UI/UX</h3><p>Designing user-friendly interfaces with a focus on usability.</p></div>
+<div class="card"><h3>HTML5</h3><p>Creating clean, semantic, and responsive page structures.</p></div>
+<div class="card"><h3>CSS3</h3><p>Using Flexbox, Grid, and animations to design beautiful layouts.</p></div>
+<div class="card"><h3>JavaScript</h3><p>Enhancing interactivity with DOM manipulation and ES6 features.</p></div>
+<div class="card"><h3>React (Learning)</h3><p>Building dynamic single-page applications.</p></div>
+<div class="card"><h3>Responsive Design</h3><p>Making websites look great on all devices.</p></div>
+</div>
+</section>
+
+<section id="about" class="section">
+<h2>About Me</h2>
+<div class="extra"><p>I'm a passionate web developer constantly learning new technologies. My goal is to build websites that not only look good but also deliver smooth experiences.</p></div>
+
+<h2>Experience</h2>
+<div class="extra"><p>Worked on multiple small projects, including portfolio websites, to-do apps, and interactive UI components. Actively learning modern frontend frameworks to enhance my skillset.</p></div>
+
+<h2>Education</h2>
+<div class="extra"><p>Self-taught developer with strong foundations in HTML, CSS, and JavaScript. Currently exploring backend technologies to become a full-stack developer.</p></div>
+
+<h2>Hobbies</h2>
+<div class="extra"><p>I love coding, gaming, designing UI elements, and experimenting with new web tools. My hobbies keep me creative and motivated to build new things.</p></div>
+</section>
+
+<section id="contact" class="section">
+<h2>Contact Me</h2>
+<form class="contact-form">
+<input type="text" placeholder="Your Name" required>
+<input type="email" placeholder="Your Email" required>
+<textarea placeholder="Your Message" rows="4" required></textarea>
+<button type="submit">Send Message</button>
+</form>
+<div class="social-links">
+<h3>Follow Me</h3>
+<a href="#">🌐 GitHub</a>
+<a href="#">💼 LinkedIn</a>
+<a href="#">🐦 Twitter</a>
+</div>
+</section>
+
+<section id="login" class="section">
+<h2>Login</h2>
+<div class="contact-form">
+<input type="text" placeholder="Username" required>
+<input type="password" placeholder="Password" required>
+<button>Login</button>
 </div>
 </section>
 
 <footer>
 <p>© 2025 My Portfolio. All Rights Reserved.</p>
 </footer>
+
 </body>
 </html>
